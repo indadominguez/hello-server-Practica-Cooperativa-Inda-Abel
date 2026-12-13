@@ -12,17 +12,17 @@ plantilla común.
 
 ## 1. Completar al crear el repositorio
 
-- **Equipo:** nombre o identificador acordado.
+- **Equipo:** EQUIPO INDA Y ABEL
 - **Integrantes y usuario GitHub:** completar la tabla.
 - **Responsabilidades/slices:** identificar quién se responsabiliza de cada
   evidencia; el trabajo puede revisarse en equipo.
 
 | Integrante | Usuario GitHub | Slice o responsabilidad |
 |---|---|---|
-| Integrante 1 | `@usuario` | HTTP / traza |
-| Integrante 2 | `@usuario` | Endpoint y prueba TDD |
-| Integrante 3 | `@usuario` | Seguridad o error controlado |
-| Integrante 4 (si procede) | `@usuario` | Integración, documentación y apoyo |
+| Integrante 1 | `Inda` | HTTP / traza |
+| Integrante 1 | `Inda` | Endpoint y prueba TDD |
+| Integrante 2 | `Abel` | Seguridad o error controlado |
+| Integrante 3 (si procede) | `Abel` | Integración, documentación y apoyo |
 
 No añadas contraseñas, tokens, cookies reales, datos personales ni rutas
 locales del equipo.
