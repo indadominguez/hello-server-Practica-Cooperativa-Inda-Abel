@@ -22,7 +22,7 @@ plantilla común.
 | Inda             | `@indadominguez` | HTTP / traza |
 | Inda             | `@indadominguez` | Endpoint y prueba TDD |
 | Abel             | `@99abeel`       | Seguridad o error controlado |
-| Abel(si procede) | `@99abeel`       | Integración, documentación y apoyo |
+| Abel             | `@99abeel`       | Integración, documentación y apoyo |
 
 No añadas contraseñas, tokens, cookies reales, datos personales ni rutas
 locales del equipo.
@@ -97,3 +97,19 @@ HTML, JSON y `/health`, y tres pruebas verdes. No incluye la solución de
 `/api/info`, la práctica resuelta, respuestas de cuestionarios ni datos de
 alumnado. CRUD, persistencia, OpenAPI y autenticación completa quedan fuera de
 este ejercicio de UD1.
+
+## 6. Resumen de entrega del equipo
+
+- **Entorno probado:** JDK `25.0.2`, Maven Wrapper (`Apache Maven 3.9.11`), Spring Boot `4.0.5`.
+- **Comandos usados (Windows / Linux-macOS):**
+  - Pasar tests: `.\mvnw.cmd test` (o `./mvnw test`)
+  - Arrancar servidor: `.\mvnw.cmd spring-boot:run` (o `./mvnw spring-boot:run`)
+  - Probar con `curl`:
+    - `curl -i http://localhost:8080/api/info`
+    - `curl -i http://localhost:8080/api/no-existe`
+    - `curl -i http://localhost:8080/health`
+- **Resultado de las pruebas:** `Tests run: 5, Failures: 0, Errors: 0, Skipped: 0` (`BUILD SUCCESS`) — incluye los 3 tests base, `servesInfo` (`/api/info`) y `returnsNotFoundForUnknownRoute` (`/api/no-existe`).
+- **Evidencias del equipo:**
+  - Traza HTTP (`@indadominguez`): [docs/traza-http.md](docs/traza-http.md)
+  - Evidencia TDD (`@indadominguez`): [docs/evidencia-tdd.md](docs/evidencia-tdd.md)
+  - Seguridad y error controlado (`@99abeel`): [docs/seguridad-error.md](docs/seguridad-error.md)

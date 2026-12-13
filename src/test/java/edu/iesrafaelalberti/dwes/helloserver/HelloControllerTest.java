@@ -47,4 +47,10 @@ class HelloControllerTest {
                 .andExpect(jsonPath("$.application").value("hello-server"))
                 .andExpect(jsonPath("$.purpose").value("observe-server-execution"));
     }
+
+    @Test
+    void returnsNotFoundForUnknownRoute() throws Exception {
+        mockMvc.perform(get("/api/no-existe"))
+                .andExpect(status().isNotFound());
+    }
 }
