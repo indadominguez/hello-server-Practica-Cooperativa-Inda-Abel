@@ -17,12 +17,12 @@ plantilla común.
 - **Responsabilidades/slices:** identificar quién se responsabiliza de cada
   evidencia; el trabajo puede revisarse en equipo.
 
-| Integrante | Usuario GitHub | Slice o responsabilidad |
-|---|---|---|
-| Integrante 1 | `Inda` | HTTP / traza |
-| Integrante 1 | `Inda` | Endpoint y prueba TDD |
-| Integrante 2 | `Abel` | Seguridad o error controlado |
-| Integrante 3 (si procede) | `Abel` | Integración, documentación y apoyo |
+| Integrante       | Usuario GitHub   | Slice o responsabilidad |
+|------------------|------------------|---|
+| Inda             | `@indadominguez` | HTTP / traza |
+| Inda             | `@indadominguez` | Endpoint y prueba TDD |
+| Abel             | `@99abeel`       | Seguridad o error controlado |
+| Abel(si procede) | `@99abeel`       | Integración, documentación y apoyo |
 
 No añadas contraseñas, tokens, cookies reales, datos personales ni rutas
 locales del equipo.
